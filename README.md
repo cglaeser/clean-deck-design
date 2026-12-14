@@ -93,6 +93,25 @@ mkdir -p ~/.gemini/config/skills
 cp -R clean-deck-design/skills/clean-deck-design ~/.gemini/config/skills/clean-deck-design
 ```
 
+### Claude.ai & Claude Desktop (One-Click Zip Upload)
+
+1. Download **`clean-deck-design.zip`** from the
+   [latest GitHub Release](https://github.com/cglaeser/clean-deck-design/releases/latest/download/clean-deck-design.zip).
+2. In Claude.ai or Claude Desktop, open **Settings → Capabilities** and make
+   sure **Code execution and file creation** is turned on.
+3. Go to **Customize → Skills** (or **Settings → Features → Custom Skills**),
+   click **Upload skill**, and select `clean-deck-design.zip`.
+
+### ChatGPT (Custom GPT / Projects) & Gemini (Gems)
+
+- **ChatGPT (Custom GPT or Project):** Paste the contents of
+  [`skills/clean-deck-design/SKILL.md`](./skills/clean-deck-design/SKILL.md)
+  into **Instructions**, and upload the four files in
+  [`skills/clean-deck-design/references/`](./skills/clean-deck-design/references/)
+  as **Knowledge / Project files**.
+- **Gemini (Gems):** Paste `SKILL.md` into the Gem’s instructions and attach the
+  four files from `references/` as reference files.
+
 ---
 
 ## Example Prompts
