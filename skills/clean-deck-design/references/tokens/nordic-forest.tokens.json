@@ -1,0 +1,62 @@
+{
+  "$description": "Nordic Forest — Deep pine ink and spruce teal modernist design system for clean-deck-design (W3C DTCG format, MIT License).",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "light": { "$value": "#FFFFFF", "$description": "Primary clean white canvas" },
+      "dark": { "$value": "#0F241D", "$description": "Deep pine ink dark canvas and split panels" },
+      "mist": { "$value": "#EDF3F0", "$description": "Faint sage mist for table headers and mid-tier columns" }
+    },
+    "text": {
+      "primaryOnLight": { "$value": "#10201A", "$description": "Deep botanical primary headlines on white" },
+      "secondaryOnLight": { "$value": "#43564E", "$description": "Muted pine body copy and captions on white" },
+      "primaryOnDark": { "$value": "#F4F8F6", "$description": "High-contrast light headlines on deep pine" },
+      "secondaryOnDark": { "$value": "#C4D4CC", "$description": "Soft sage body copy on deep pine" },
+      "folio": { "$value": "#5B6F66", "$description": "Quiet monospace section folio color" }
+    },
+    "border": {
+      "hairline": { "$value": "#CFDAD4", "$description": "1pt sage-grey hairline dividers" },
+      "strong": { "$value": "#0F241D", "$description": "2pt column anchor stroke and table header rule" }
+    },
+    "accent": {
+      "onLight": { "$value": "#0F766E", "$description": "Deep spruce teal focal accent on white" },
+      "onDark": { "$value": "#5EEAD4", "$description": "Bright mint-teal focal accent on deep pine" },
+      "chartSecondary": { "$value": "#2F5D50", "$description": "Forest slate secondary chart series color" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "$type": "fontFamily",
+      "display": { "$value": ["Space Grotesk", "Avenir Next", "Helvetica Neue", "sans-serif"] },
+      "body": { "$value": ["Plus Jakarta Sans", "Helvetica Neue", "Arial", "sans-serif"] },
+      "mono": { "$value": ["JetBrains Mono", "Menlo", "Consolas", "monospace"] }
+    },
+    "fontSize": {
+      "$type": "dimension",
+      "coverTitle": { "$value": "56pt" },
+      "slideHeadline": { "$value": "32pt" },
+      "subhead": { "$value": "16pt" },
+      "body": { "$value": "13.5pt" },
+      "caption": { "$value": "10.5pt" },
+      "folio": { "$value": "9pt" }
+    }
+  },
+  "spacing": {
+    "$type": "dimension",
+    "baseUnit": { "$value": "8pt" },
+    "slideMarginX": { "$value": "64pt" },
+    "slideMarginY": { "$value": "48pt" },
+    "documentMarginX": { "$value": "56pt" },
+    "gutter": { "$value": "16pt" }
+  },
+  "borderWidth": {
+    "$type": "dimension",
+    "hairline": { "$value": "1pt" },
+    "anchor": { "$value": "2pt" }
+  },
+  "borderRadius": {
+    "$type": "dimension",
+    "none": { "$value": "0pt" },
+    "badge": { "$value": "4pt" }
+  }
+}

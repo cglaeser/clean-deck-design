@@ -1,0 +1,62 @@
+{
+  "$description": "Editorial Warm — Archival paper, warm espresso ink, and terracotta design system for clean-deck-design (W3C DTCG format, MIT License).",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "light": { "$value": "#FAF8F5", "$description": "Warm archival paper light canvas" },
+      "dark": { "$value": "#1C1917", "$description": "Warm espresso ink dark canvas and split panels" },
+      "mist": { "$value": "#EFECE6", "$description": "Warm linen tint for table headers and mid-tier columns" }
+    },
+    "text": {
+      "primaryOnLight": { "$value": "#1C1917", "$description": "Warm ink primary headlines on archival paper" },
+      "secondaryOnLight": { "$value": "#57534E", "$description": "Warm stone body copy and captions" },
+      "primaryOnDark": { "$value": "#FAF8F5", "$description": "Warm off-white headlines on dark canvas" },
+      "secondaryOnDark": { "$value": "#D6D3D1", "$description": "Soft stone body copy on dark canvas" },
+      "folio": { "$value": "#78716C", "$description": "Quiet monospace section folio color" }
+    },
+    "border": {
+      "hairline": { "$value": "#D6D3CD", "$description": "1pt warm hairline dividers" },
+      "strong": { "$value": "#1C1917", "$description": "2pt column anchor stroke and table header rule" }
+    },
+    "accent": {
+      "onLight": { "$value": "#9A3412", "$description": "Burnt terracotta focal accent on warm paper" },
+      "onDark": { "$value": "#FB923C", "$description": "Warm apricot focal accent on espresso dark canvas" },
+      "chartSecondary": { "$value": "#44403C", "$description": "Charcoal stone secondary chart series color" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "$type": "fontFamily",
+      "display": { "$value": ["Instrument Serif", "Fraunces", "Georgia", "serif"] },
+      "body": { "$value": ["DM Sans", "Helvetica Neue", "Arial", "sans-serif"] },
+      "mono": { "$value": ["JetBrains Mono", "Menlo", "Consolas", "monospace"] }
+    },
+    "fontSize": {
+      "$type": "dimension",
+      "coverTitle": { "$value": "56pt" },
+      "slideHeadline": { "$value": "34pt" },
+      "subhead": { "$value": "16pt" },
+      "body": { "$value": "13.5pt" },
+      "caption": { "$value": "10.5pt" },
+      "folio": { "$value": "9pt" }
+    }
+  },
+  "spacing": {
+    "$type": "dimension",
+    "baseUnit": { "$value": "8pt" },
+    "slideMarginX": { "$value": "64pt" },
+    "slideMarginY": { "$value": "48pt" },
+    "documentMarginX": { "$value": "56pt" },
+    "gutter": { "$value": "16pt" }
+  },
+  "borderWidth": {
+    "$type": "dimension",
+    "hairline": { "$value": "1pt" },
+    "anchor": { "$value": "2pt" }
+  },
+  "borderRadius": {
+    "$type": "dimension",
+    "none": { "$value": "0pt" },
+    "badge": { "$value": "4pt" }
+  }
+}

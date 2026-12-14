@@ -1,0 +1,62 @@
+{
+  "$description": "Alpine Slate — Minimalist charcoal-and-vermilion Swiss design system for clean-deck-design (W3C DTCG format, MIT License).",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "light": { "$value": "#FFFFFF", "$description": "Primary light slide and document canvas" },
+      "dark": { "$value": "#141920", "$description": "Deep charcoal-slate dark canvas and split panels" },
+      "mist": { "$value": "#F1F3F5", "$description": "Neutral cool grey tint for table headers and mid-tier columns" }
+    },
+    "text": {
+      "primaryOnLight": { "$value": "#111318", "$description": "Primary headlines and statements on light canvas" },
+      "secondaryOnLight": { "$value": "#4A5568", "$description": "Body copy and captions on light canvas" },
+      "primaryOnDark": { "$value": "#F8FAFC", "$description": "Primary headlines on dark canvas" },
+      "secondaryOnDark": { "$value": "#CBD5E1", "$description": "Body copy on dark canvas" },
+      "folio": { "$value": "#64748B", "$description": "Quiet monospace section folio color" }
+    },
+    "border": {
+      "hairline": { "$value": "#D5DAE0", "$description": "1pt grid and table dividers" },
+      "strong": { "$value": "#141920", "$description": "2pt column anchor stroke and table header rule" }
+    },
+    "accent": {
+      "onLight": { "$value": "#B91C1C", "$description": "Swiss vermilion focal accent on white canvas" },
+      "onDark": { "$value": "#F87171", "$description": "Lifted vermilion focal accent on dark canvas" },
+      "chartSecondary": { "$value": "#334155", "$description": "Slate secondary chart series color" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "$type": "fontFamily",
+      "display": { "$value": ["Space Grotesk", "Avenir Next", "Helvetica Neue", "sans-serif"] },
+      "body": { "$value": ["Plus Jakarta Sans", "Helvetica Neue", "Arial", "sans-serif"] },
+      "mono": { "$value": ["JetBrains Mono", "Menlo", "Consolas", "monospace"] }
+    },
+    "fontSize": {
+      "$type": "dimension",
+      "coverTitle": { "$value": "56pt" },
+      "slideHeadline": { "$value": "32pt" },
+      "subhead": { "$value": "16pt" },
+      "body": { "$value": "13.5pt" },
+      "caption": { "$value": "10.5pt" },
+      "folio": { "$value": "9pt" }
+    }
+  },
+  "spacing": {
+    "$type": "dimension",
+    "baseUnit": { "$value": "8pt" },
+    "slideMarginX": { "$value": "64pt" },
+    "slideMarginY": { "$value": "48pt" },
+    "documentMarginX": { "$value": "56pt" },
+    "gutter": { "$value": "16pt" }
+  },
+  "borderWidth": {
+    "$type": "dimension",
+    "hairline": { "$value": "1pt" },
+    "anchor": { "$value": "2pt" }
+  },
+  "borderRadius": {
+    "$type": "dimension",
+    "none": { "$value": "0pt" },
+    "badge": { "$value": "4pt" }
+  }
+}

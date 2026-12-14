@@ -1,0 +1,62 @@
+{
+  "$description": "Swiss Maritime — High-contrast maritime Swiss design system for clean-deck-design (W3C DTCG format, MIT License).",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "light": { "$value": "#FFFFFF", "$description": "Primary light slide and document canvas" },
+      "dark": { "$value": "#0D1C33", "$description": "Maritime Ink dark canvas, cover top half, 50/50 dark split, data anchor callouts" },
+      "mist": { "$value": "#EEF1F6", "$description": "Cool Mist subtle tonal step for table headers and mid-tier columns" }
+    },
+    "text": {
+      "primaryOnLight": { "$value": "#111827", "$description": "Obsidian primary headlines and key statements on light canvas (17.7:1)" },
+      "secondaryOnLight": { "$value": "#4B5563", "$description": "Slate body copy, captions, and footnotes on light canvas (7.5:1)" },
+      "primaryOnDark": { "$value": "#F8FAFC", "$description": "Crisp White headlines and emphasis on dark canvas (16.5:1)" },
+      "secondaryOnDark": { "$value": "#CBD5E1", "$description": "Ice Slate body copy on dark canvas (11.2:1)" },
+      "folio": { "$value": "#6B7280", "$description": "Quiet monospace section folio and metadata color" }
+    },
+    "border": {
+      "hairline": { "$value": "#D1D5DB", "$description": "Silver Rule 1pt grid and table row dividers" },
+      "strong": { "$value": "#0D1C33", "$description": "2pt column anchor stroke and table header rule" }
+    },
+    "accent": {
+      "onLight": { "$value": "#C25E00", "$description": "Harbour Amber focal accent on white canvas (4.6:1)" },
+      "onDark": { "$value": "#F0A854", "$description": "Sunset Gold focal accent on dark canvas (8.5:1)" },
+      "chartSecondary": { "$value": "#24507E", "$description": "Desaturated Steel secondary chart series color" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "$type": "fontFamily",
+      "display": { "$value": ["Space Grotesk", "Avenir Next", "Helvetica Neue", "sans-serif"], "$description": "Display headlines and monumental figures" },
+      "body": { "$value": ["Plus Jakarta Sans", "Helvetica Neue", "Arial", "sans-serif"], "$description": "Body copy, bullets, and tables" },
+      "mono": { "$value": ["JetBrains Mono", "Menlo", "Consolas", "monospace"], "$description": "Quiet section folios, timelines, indices, and tabular metrics" }
+    },
+    "fontSize": {
+      "$type": "dimension",
+      "coverTitle": { "$value": "56pt" },
+      "slideHeadline": { "$value": "32pt" },
+      "subhead": { "$value": "16pt" },
+      "body": { "$value": "13.5pt" },
+      "caption": { "$value": "10.5pt" },
+      "folio": { "$value": "9pt" }
+    }
+  },
+  "spacing": {
+    "$type": "dimension",
+    "baseUnit": { "$value": "8pt" },
+    "slideMarginX": { "$value": "64pt" },
+    "slideMarginY": { "$value": "48pt" },
+    "documentMarginX": { "$value": "56pt" },
+    "gutter": { "$value": "16pt" }
+  },
+  "borderWidth": {
+    "$type": "dimension",
+    "hairline": { "$value": "1pt" },
+    "anchor": { "$value": "2pt" }
+  },
+  "borderRadius": {
+    "$type": "dimension",
+    "none": { "$value": "0pt", "$description": "Swiss grid panels and splits use sharp 0pt corners" },
+    "badge": { "$value": "4pt", "$description": "Subtle radius reserved for status pills and callout badges only" }
+  }
+}

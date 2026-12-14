@@ -139,3 +139,27 @@ Before applying any custom or photo-derived palette, verify EVERY check below:
 **Rule:** Always show the user the verified token table (with any adjustments
 made to pass contrast/projector checks) and confirm before rolling it out across
 the deck.
+
+---
+
+## 4. Machine-Readable W3C DTCG `.tokens.json` Export
+
+For interoperability with **Claude Design Systems**, Figma Tokens Studio, and
+Style Dictionary, every preset ships as a standard W3C Design Tokens Community
+Group (`.tokens.json`) file:
+
+- [tokens/swiss-maritime.tokens.json](./tokens/swiss-maritime.tokens.json)
+- [tokens/alpine-slate.tokens.json](./tokens/alpine-slate.tokens.json)
+- [tokens/editorial-warm.tokens.json](./tokens/editorial-warm.tokens.json)
+- [tokens/nordic-forest.tokens.json](./tokens/nordic-forest.tokens.json)
+
+Whenever you derive a **custom** or **cover-photo** palette (after passing the
+Presentation Suitability Gate), emit a matching `<theme-name>.tokens.json` next
+to `Visual_Styleguide.md` using the exact same W3C DTCG structure:
+
+- Top-level groups: `color` (`surface`, `text`, `border`, `accent`),
+  `typography` (`fontFamily`, `fontSize`), `spacing`, `borderWidth`, and
+  `borderRadius`.
+- Every leaf token includes `$value` (and `$description` noting its role and
+  verified contrast), with `$type` declared at the group or token level (`color`,
+  `fontFamily`, `dimension`).

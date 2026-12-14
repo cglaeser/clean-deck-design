@@ -129,9 +129,17 @@ If any raw photo or custom color fails a check, **do not silently fail or ship
 low-contrast slides** — report which color failed, preserve the hue’s mood, and
 present adjusted presentation-safe hex tokens for quick user confirmation.
 
-Write the agreed palette, typography, and grid rules into a short standalone
-`Visual_Styleguide.md` next to the deck so every future edit and companion PDF
-stays consistent.
+Write the agreed palette, typography, and grid rules into **two companion
+files** next to the deck so every future edit, companion PDF, and design tool
+stays synchronized:
+
+1. **`Visual_Styleguide.md`** — Human-readable palette table, font roles, and
+   spatial rules.
+2. **`<theme-name>.tokens.json`** — Machine-readable **W3C DTCG** design tokens
+   (following the schema in [references/design-tokens.md](./references/design-tokens.md)
+   or copied from the matching preset in `references/tokens/`), ready to import
+   directly into **Claude Design Systems**, Figma Tokens Studio, or Style
+   Dictionary.
 
 ### 3. Plan Narrative Rhythm & Assign Layout Archetypes
 

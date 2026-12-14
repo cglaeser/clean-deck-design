@@ -24,13 +24,16 @@ design workflow:
 
 - **Anti-AI-Slop Rules:** Replaces floating grey boxes with negative space,
   8 pt modular alignment, quiet monospace folios, and 1 pt hairline dividers.
-- **Flexible, Verified Color & Typography Systems:**
+- **Flexible, Verified Color & Typography Systems (with W3C DTCG `.tokens.json`):**
   - 4 clean-room built-in presets (*Swiss Maritime*, *Alpine Slate*, *Editorial
-    Warm*, *Nordic Forest*) using 100% free OFL Google Fonts.
+    Warm*, *Nordic Forest*) using 100% free OFL Google Fonts — each bundled as a
+    ready-to-import **W3C DTCG `.tokens.json`** file for **Claude Design
+    Systems**, Figma, or Style Dictionary.
   - Full custom palette & font creation from user inputs **or derived directly
     from a cover photograph** — guarded by a mandatory **Presentation
     Suitability Gate** (WCAG contrast, projector wash-out, dark/light accent
-    splitting, and color-blind checks).
+    splitting, and color-blind checks) and exported to both `Visual_Styleguide.md`
+    and `<theme-name>.tokens.json`.
 - **6 Content-Driven Layout Archetypes:** Asymmetric 1/3–2/3 splits, full-bleed
   50/50 contrasts, flush hairline grids, geometric timeline spines, zero-gutter
   progressive tonal escalations, and high-contrast data + dark anchor callouts.
@@ -56,10 +59,15 @@ clean-deck-design/
     └── clean-deck-design/
         ├── SKILL.md                         # Core workflow, rules & QA loop
         └── references/
-            ├── design-tokens.md             # 4 clean-room palettes, fonts & photo suitability gate
+            ├── design-tokens.md             # 4 clean-room palettes, fonts, photo gate & DTCG schema
             ├── layout-archetypes.md         # 6 content-driven 16:9 layout blueprints
             ├── illustrations.md             # Editorial monoline art & transparent keying guide
-            └── companion-pdfs.md            # Matching A4/Letter PDFs & public handout audit
+            ├── companion-pdfs.md            # Matching A4/Letter PDFs & public handout audit
+            └── tokens/
+                ├── swiss-maritime.tokens.json
+                ├── alpine-slate.tokens.json
+                ├── editorial-warm.tokens.json
+                └── nordic-forest.tokens.json
 ```
 
 ---
