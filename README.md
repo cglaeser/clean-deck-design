@@ -88,6 +88,7 @@ skills directory:
 | Agent | Global Skills Path | Project-Local Path |
 | :--- | :--- | :--- |
 | **Antigravity** | `~/.gemini/config/skills/clean-deck-design/` | `.agents/skills/clean-deck-design/` |
+| **GitHub Copilot** *(VS Code, Visual Studio, JetBrains, CLI, Coding Agent)* | `~/.copilot/skills/clean-deck-design/` *(also reads `~/.agents/skills/` & `~/.claude/skills/`)* | `.github/skills/clean-deck-design/` |
 | **Claude Code** | `~/.claude/skills/clean-deck-design/` | `.claude/skills/clean-deck-design/` |
 | **Codex** | `~/.agents/skills/clean-deck-design/` | `.agents/skills/clean-deck-design/` |
 | **Gemini CLI** | `~/.gemini/skills/clean-deck-design/` | `.gemini/skills/clean-deck-design/` |
@@ -110,13 +111,16 @@ cp -R clean-deck-design/skills/clean-deck-design ~/.gemini/config/skills/clean-d
 3. Go to **Customize → Skills** (or **Settings → Features → Custom Skills**),
    click **Upload skill**, and select `clean-deck-design.zip`.
 
-### ChatGPT (Custom GPT / Projects) & Gemini (Gems)
+### ChatGPT, Microsoft 365 Copilot & Gemini (Gems)
 
 - **ChatGPT (Custom GPT or Project):** Paste the contents of
   [`skills/clean-deck-design/SKILL.md`](./skills/clean-deck-design/SKILL.md)
   into **Instructions**, and upload the four files in
   [`skills/clean-deck-design/references/`](./skills/clean-deck-design/references/)
   as **Knowledge / Project files**.
+- **Microsoft 365 Copilot (Copilot Studio / Declarative Agent):** Paste
+  `SKILL.md` into the agent’s **Instructions** and attach the four files in
+  `references/` as **Knowledge**.
 - **Gemini (Gems):** Paste `SKILL.md` into the Gem’s instructions and attach the
   four files from `references/` as reference files.
 
